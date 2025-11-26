@@ -1,0 +1,19 @@
+{
+    "bookNotFound": "Книга не найдена",
+    "bookUpdatedSuccessfully": "Книга обновлена успешно",
+    "bookDeletedSuccessfully": "Книга удалена успешно",
+
+    "bookNameRequired": "Название книги обязательно.",
+    "bookNameLengthValidation": "Название книги должно быть от 5 до 100 символов.",
+    
+    "priceRequired": "Цена обязательна.",
+    "priceRangeValidation": "Цена должна быть от 1 до 1000.",
+    
+    "stockCountRequired": "Количество на складе обязательно.",
+    "stockCountRangeValidation": "Количество должно быть от 1 до 255.",
+    
+    "imageRequired": "URL изображения обязателен.",
+    "imageUrlValidation": "Изображение должно быть валидным URL.",
+    
+    "invalidBookID": "Неправильный ID номер"
+}
